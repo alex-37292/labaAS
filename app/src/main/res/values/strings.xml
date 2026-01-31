@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">FirstLaba</string>
+    <string name="input_email">Введите email</string>
+    <string name="label_email">E-mail</string>
+    <string name="label_password">Пароль</string>
+    <string name="input_password">Введите пароль</string>
+    <string name="label_btn_login">Войти</string>
+    <string name="label_btn_back">Назад</string>
+</resources>
